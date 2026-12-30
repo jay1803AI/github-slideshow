@@ -1,0 +1,30 @@
+appId: com.jarvis.assistant
+productName: Jarvis
+directories: { output: release, buildResources: build }
+# Only these go into the app. .env can never be included.
+files: ["out/**", "package.json", "!**/.env*"]
+extraResources:
+  - { from: persona.md, to: persona.md }
+  - { from: approved.json, to: approved.json }
+  - { from: build, to: build, filter: ["*.png"] }
+asar: true
+npmRebuild: false
+publish: null
+win:
+  target: [{ target: nsis, arch: [x64] }]
+  icon: build/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: Jarvis-Setup-${version}.${ext}
+mac:
+  target: [{ target: dmg, arch: [arm64, x64] }]
+  icon: build/icon.png
+  category: public.app-category.productivity
+  hardenedRuntime: true
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  extendInfo:
+    NSMicrophoneUsageDescription: Jarvis listens when you hold the spacebar, use the shortcut, or say "Hey Jarvis".
+dmg: { artifactName: "Jarvis-${version}-${arch}.${ext}" }
+linux: { target: [AppImage], icon: build/icon.png, category: Utility }

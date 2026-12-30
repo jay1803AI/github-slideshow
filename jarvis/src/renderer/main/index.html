@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>Jarvis</title>
+<link rel="stylesheet" href="./main.css">
+</head>
+<body>
+<div id="stage" aria-hidden="true"></div>
+<label class="unseen" for="type">Type a message to Jarvis</label>
+<input class="unseen" id="type" autocomplete="off" maxlength="2000" tabindex="-1">
+<div class="unseen" id="status" role="status"></div>
+<div class="unseen" id="spoken" aria-live="polite"></div>
+<script type="module" src="./main.ts"></script>
+</body>
+</html>

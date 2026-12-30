@@ -1,0 +1,39 @@
+{
+  "name": "jarvis-assistant",
+  "productName": "Jarvis",
+  "version": "1.0.0",
+  "description": "Voice-first desktop assistant",
+  "author": "Jarvis",
+  "private": true,
+  "type": "module",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "npm run typecheck && electron-vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:packaged": "node tests/packaged.mjs",
+    "test:e2e": "npm run build && node tests/e2e.mjs",
+    "dist": "npm run build && electron-builder",
+    "dist:win": "npm run build && electron-builder --win",
+    "dist:mac": "npm run build && electron-builder --mac"
+  },
+  "devDependencies": {
+    "@fontsource/orbitron": "^6.0.0",
+    "@fontsource/rajdhani": "^6.0.0",
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "onnxruntime-web": "^1.31.1",
+    "pixi.js": "^8.24.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@msgpack/msgpack": "^3.1.3",
+    "ws": "^8.23.4"
+  }
+}

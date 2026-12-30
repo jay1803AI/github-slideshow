@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Jarvis Settings</title><link rel="stylesheet" href="./settings.css"></head>
+<body>
+<h1>Settings</h1>
+<p id="warning" class="warn" hidden>This computer cannot encrypt keys, so they will not be saved. They will work until you quit.</p>
+<form id="keys">
+  <label>Groq API key <span id="groqState"></span><input id="groq" type="password" autocomplete="off" placeholder="Paste a new key"></label>
+  <label>Fish Audio API key <span id="fishState"></span><input id="fish" type="password" autocomplete="off" placeholder="Paste a new key"></label>
+  <label>Fish Audio voice ID<input id="voiceId" autocomplete="off" spellcheck="false"></label>
+  <label>Speech engine<input id="ttsModel" autocomplete="off" spellcheck="false"></label>
+  <label>Microphone<select id="micId"></select></label>
+  <label>Speaker<select id="speakerId"></select></label>
+  <label>Summon shortcut<input id="shortcut" readonly title="Click, then press the keys you want"></label>
+  <label>Home city, for weather<input id="homeCity"></label>
+  <label class="check"><input id="handsFree" type="checkbox"> Hands-free: listen for “Hey Jarvis” and let me interrupt</label>
+  <label class="check"><input id="startAtLogin" type="checkbox"> Start when I log in</label>
+  <div class="row"><button type="submit">Save</button><button type="button" id="test">Test connection</button></div>
+</form>
+<pre id="result" role="status"></pre>
+<script type="module" src="./settings.ts"></script>
+</body>
+</html>

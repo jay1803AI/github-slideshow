@@ -1,0 +1,10 @@
+[
+  { "name": "YouTube", "url": "https://www.youtube.com" },
+  { "name": "Gmail", "url": "https://mail.google.com" },
+  { "name": "Google", "url": "https://www.google.com" },
+  { "name": "Google Calendar", "url": "https://calendar.google.com" },
+  { "name": "GitHub", "url": "https://github.com" },
+  { "name": "Calculator", "win": "calc.exe", "mac": "Calculator", "linux": "gnome-calculator" },
+  { "name": "Notepad", "win": "notepad.exe", "mac": "TextEdit", "linux": "gedit" },
+  { "name": "File Explorer", "win": "explorer.exe", "mac": "Finder", "linux": "nautilus" }
+]
